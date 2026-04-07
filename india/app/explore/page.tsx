@@ -56,10 +56,10 @@ export default function ExplorePage() {
             className="hide-scrollbar"
           >
             {[
-              { title: "ISRO Space Missions", img: "/indiagate.jpg", desc: "Reaching the moon and beyond with Mangalyaan & Chandrayaan." },
-              { title: "Economic Independence", img: "/redfort.jpg", desc: "A rapidly growing digital infrastructure uniting 1.4 billion people." },
-              { title: "Cultural Heritage", img: "/jaipurpalace.jpg", desc: "Preserving monuments of unparalleled beauty and mathematical genius." },
-              { title: "Sustainable Future", img: "/keralabackwater.jpg", desc: "Championing global environmental initiatives natively." }
+              { title: "ISRO Space Missions", img: "/P1.jpg", desc: "Reaching the moon and beyond with Mangalyaan & Chandrayaan." },
+              { title: "Economic Independence", img: "/P2.jpg", desc: "A rapidly growing digital infrastructure uniting 1.4 billion people." },
+              { title: "Cultural Heritage", img: "/H2.jpg", desc: "Preserving monuments of unparalleled beauty and mathematical genius." },
+              { title: "Sustainable Future", img: "/N2.jpg", desc: "Championing global environmental initiatives natively." }
             ].map((item, i) => (
               <motion.div 
                 key={i} whileHover={{ y: -10, boxShadow: '0 20px 40px rgba(0,0,0,0.1)' }}
@@ -78,7 +78,7 @@ export default function ExplorePage() {
 
       {/* 🪖 SECTION 2: Guardians of the Nation */}
       <section ref={parallaxRef} style={{ position: "relative", margin: "80px 0", overflow: "hidden" }}>
-        <motion.div style={{ y, position: "absolute", inset: 0, background: "url('/ladakhmountains.jpg') center/cover", opacity: 0.15, zIndex: 0 }} />
+        <motion.div style={{ y, position: "absolute", inset: 0, background: "url('/A2.jpg') center/cover", opacity: 0.15, zIndex: 0 }} />
         <div style={{ position: "relative", zIndex: 1, background: "linear-gradient(to right, rgba(15, 17, 21, 0.9), rgba(15, 17, 21, 0.7))", padding: "100px 40px" }}>
           <div style={{ maxWidth: "1400px", margin: "0 auto", textAlign: 'center' }}>
             <motion.div initial={{ rotate: -10, opacity: 0 }} whileInView={{ rotate: 0, opacity: 1 }} viewport={{ once: true }} transition={{ type: "spring" as any, stiffness: 100 }}>
@@ -109,10 +109,10 @@ export default function ExplorePage() {
             <h2 style={{ fontSize: "2.5rem", fontWeight: "800", color: "var(--text-primary)", marginBottom: "40px", borderLeft: "5px solid var(--green)", paddingLeft: "15px" }}>🏞️ Explore Nature</h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(350px, 1fr))", gap: "30px" }}>
               {[
-                { src: "/waterfall.jpg", title: "Lush Waterfalls", gridSpan: "span 2" },
-                { src: "/tiger.jpg", title: "Untamed Forests", gridSpan: "span 1" },
-                { src: "/ladakhmountains.jpg", title: "Himalayan Peaks", gridSpan: "span 2" },
-                { src: "/peacock.jpg", title: "Vibrant Wildlife", gridSpan: "span 1" },
+                { src: "/N3.jpg", title: "Lush Waterfalls", gridSpan: "span 2" },
+                { src: "/N4.jpg", title: "Untamed Forests", gridSpan: "span 1" },
+                { src: "/N5.jpg", title: "Himalayan Peaks", gridSpan: "span 2" },
+                { src: "/N6.jpg", title: "Vibrant Wildlife", gridSpan: "span 1" },
               ].map((img, i) => (
                 <motion.div key={i} initial={{ opacity: 0, scale: 0.9 }} whileInView={{ opacity: 1, scale: 1 }} viewport={{ once: true }} transition={{ delay: i * 0.1 }}
                   style={{ position: 'relative', overflow: "hidden", borderRadius: "24px", minHeight: "350px", gridColumn: img.gridSpan }}

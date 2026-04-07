@@ -5,9 +5,9 @@ import { ArrowRight } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
 const images = [
-  "/jaipurpalace.jpg",
-  "/indiagate.jpg",
-  "/varanasi.jpg"
+  "/Taj.jpg",
+  "/C6.jpg",
+  "/varanasi2.jpg"
 ];
 
 export default function Login() {

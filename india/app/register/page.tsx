@@ -5,9 +5,9 @@ import { ArrowRight } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
 const images = [
-  "/waterfall.jpg",
-  "/tiger.jpg",
-  "/keralabackwater.jpg"
+  "/G3.jpg",
+  "/W1.jpg",
+  "/N7.jpg"
 ];
 
 export default function Register() {

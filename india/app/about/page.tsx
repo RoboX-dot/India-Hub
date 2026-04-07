@@ -26,7 +26,7 @@ export default function AboutPage() {
       <section style={{ position: "relative", height: "60vh", display: "flex", alignItems: "center", justifyContent: "center", overflow: "hidden" }}>
         <motion.img
           initial={{ scale: 1.2 }} animate={{ scale: 1 }} transition={{ duration: 2, ease: "easeOut" }}
-          src="/redfort.jpg"
+          src="/H3.jpg"
           alt="Incredible India Heritage"
           style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", zIndex: 0 }}
         />
@@ -61,7 +61,7 @@ export default function AboutPage() {
             </p>
           </motion.div>
           <motion.div variants={fadeUp} style={{ position: "relative", height: "400px", borderRadius: "30px", overflow: "hidden", boxShadow: "0 20px 40px rgba(0,0,0,0.1)" }}>
-             <img src="/keralabackwater.jpg" alt="Kerala" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+             <img src="/N8.jpg" alt="Kerala" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
           </motion.div>
         </motion.section>
 

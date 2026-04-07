@@ -7,11 +7,11 @@ import Link from "next/link";
 import styles from "../components/landing.module.css";
 
 const heroImages = [
-  "/indiagate.jpg",
-  "/keralabackwater.jpg",
-  "/redfort.jpg",
-  "/tiger.jpg",
-  "/waterfall.jpg"
+  "/H1.jpg",
+  "/Ayodhya.jpg",
+  "/Taj2.jpg",
+  "/N6.jpg",
+  "/C1.jpg"
 ];
 
 function ScrollProgress() {
@@ -139,10 +139,10 @@ function SectionAction() {
          <h2 style={{ fontSize: "3rem", fontWeight: "800", color: "var(--text-primary)", marginBottom: "50px" }}>🧭 What You Can Do Here</h2>
          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "30px" }}>
            {[
-             { title: "Explore Places", img: "/jaipurpalace.jpg", link: "/explore" },
-             { title: "Plan Trips", img: "/ladakhmountains.jpg", link: "/tourism/planner" },
-             { title: "Get Live News", img: "/indiagate.jpg", link: "/news" },
-             { title: "Learn About India", img: "/varanasi.jpg", link: "/about" },
+             { title: "Explore Places", img: "/E1.jpg", link: "/explore" },
+             { title: "Plan Trips", img: "/T1.jpg", link: "/tourism/planner" },
+             { title: "Get Live News", img: "/N1.jpg", link: "/news" },
+             { title: "Learn About India", img: "/C2.jpg", link: "/about" },
            ].map((action, i) => (
              <Link href={action.link} key={i}>
                <motion.div whileHover={{ scale: 1.03 }} initial={{ opacity: 0, scale: 0.9 }} whileInView={{ opacity: 1, scale: 1 }} viewport={{ once: true }} transition={{ delay: i * 0.1 }} style={{ position: "relative", height: "300px", borderRadius: "24px", overflow: "hidden", boxShadow: "0 10px 40px rgba(0,0,0,0.1)" }}>
@@ -166,7 +166,7 @@ function SectionNation() {
 
   return (
     <section ref={parallaxRef} style={{ position: "relative", overflow: "hidden", minHeight: "80vh", display: "flex", alignItems: "center", justifyContent: "center" }}>
-      <motion.div style={{ y, position: "absolute", width: "100%", height: "120%", background: "url('/ladakhmountains.jpg') center/cover", opacity: 0.4, zIndex: 0 }} />
+      <motion.div style={{ y, position: "absolute", width: "100%", height: "120%", background: "url('/G1.jpg') center/cover", opacity: 0.4, zIndex: 0 }} />
       <div style={{ position: "absolute", inset: 0, background: "linear-gradient(to right, var(--bg-color), transparent)", zIndex: 1 }} />
       
       <div style={{ position: "relative", zIndex: 2, maxWidth: "1200px", width: "100%", display: "flex", alignItems: "center", padding: "0 40px" }}>
