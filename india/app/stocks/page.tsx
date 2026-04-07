@@ -1,0 +1,1 @@
+export default function Page() { return <div style={{padding: '100px 20px', textAlign: 'center', color: 'var(--text-primary)'}}><h1>stocks</h1><p>Under construction.</p></div>; }
