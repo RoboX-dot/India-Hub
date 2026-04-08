@@ -11,7 +11,11 @@ const heroImages = [
   "/Ayodhya.jpg",
   "/Taj2.jpg",
   "/N6.jpg",
-  "/C1.jpg"
+  "/C1.jpg",
+  "/A5.jpg",
+  "/G5.jpg",
+  "/W4.jpg",
+  "/T2.jpg"
 ];
 
 function ScrollProgress() {
@@ -283,15 +287,60 @@ function Footer() {
   );
 }
 
+function SectionGallery() {
+  const imagesRow1 = [
+    "/A1.jpg", "/A3.jpg", "/C2.jpg", "/C7.jpg", "/E2.jpg", "/G2.jpg", "/G4.jpg", "/H1.jpg", "/H3.jpg", "/N1.jpg", "/N3.jpg", "/N5.jpg", "/N7.jpg", "/P1.jpg", "/T1.jpg", "/W1.jpg", "/W3.jpg"
+  ];
+  const imagesRow2 = [
+    "/A2.jpg", "/A4.jpg", "/C6.jpg", "/E1.jpg", "/G3.jpg", "/H2.jpg", "/H4.jpg", "/N2.jpg", "/N4.jpg", "/N8.jpg", "/P2.jpg", "/T2.jpg", "/W2.jpg", "/W4.jpg", "/Taj.jpg", "/deepak-rastogi-Pkq6SCGqrdA-unsplash.jpg"
+  ];
+
+  return (
+    <section style={{ padding: "100px 0", background: "var(--bg-darker)", overflow: "hidden" }}>
+      <div style={{ textAlign: "center", marginBottom: "60px", padding: "0 20px" }}>
+        <h2 style={{ fontSize: "3.5rem", fontWeight: "900", color: "var(--text-primary)" }}>Colors of India 🇮🇳</h2>
+        <p style={{ fontSize: "1.2rem", color: "var(--text-secondary)", maxWidth: "600px", margin: "0 auto" }}>A visual journey through our diverse landscapes, architecture, culture, and wildlife.</p>
+      </div>
+
+      <div style={{ position: "relative", width: "100%", display: "flex", flexDirection: "column", gap: "20px" }}>
+        <motion.div
+           animate={{ x: [0, -3000] }}
+           transition={{ ease: "linear", duration: 40, repeat: Infinity }}
+           style={{ display: "flex", gap: "20px", width: "max-content" }}
+        >
+           {[...imagesRow1, ...imagesRow1].map((src, i) => (
+             <div key={i} style={{ width: "380px", height: "260px", borderRadius: "20px", overflow: "hidden", flexShrink: 0, boxShadow: "0 10px 20px rgba(0,0,0,0.3)" }}>
+               <img src={src} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+             </div>
+           ))}
+        </motion.div>
+
+        <motion.div
+           animate={{ x: [-3000, 0] }}
+           transition={{ ease: "linear", duration: 45, repeat: Infinity }}
+           style={{ display: "flex", gap: "20px", width: "max-content" }}
+        >
+           {[...imagesRow2, ...imagesRow2].map((src, i) => (
+             <div key={i} style={{ width: "420px", height: "300px", borderRadius: "20px", overflow: "hidden", flexShrink: 0, boxShadow: "0 10px 20px rgba(0,0,0,0.3)" }}>
+               <img src={src} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+             </div>
+           ))}
+        </motion.div>
+      </div>
+    </section>
+  )
+}
+
 export default function LandingPage() {
   return (
-    <div style={{ width: '100VW', overflowX: "hidden", background: "var(--bg-color)" }}>
+    <div style={{ width: '100vw', overflowX: "hidden", background: "var(--bg-color)" }}>
       <ScrollProgress />
       <HeroSection />
       <SectionWhatIs />
       <SectionUnique />
       <SectionAction />
       <SectionNation />
+      <SectionGallery />
       <SectionLive />
       <FinalCTA />
       <Footer />
