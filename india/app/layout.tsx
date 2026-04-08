@@ -13,6 +13,7 @@ export const metadata: Metadata = {
 };
 
 import Navbar from "@/components/Navbar";
+import FloatingAssistant from "@/components/FloatingAssistant";
 
 export default function RootLayout({
   children,
@@ -24,6 +25,7 @@ export default function RootLayout({
       <body className={outfit.className}>
         <Navbar />
         {children}
+        <FloatingAssistant />
       </body>
     </html>
   );

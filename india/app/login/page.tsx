@@ -1,8 +1,37 @@
 "use client";
 import { useState, useEffect } from "react";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, HelpCircle, Mail, ShieldCheck } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
+
+function SupportFooter() {
+  return (
+    <footer style={{ 
+      width: '100%', 
+      padding: '40px 20px', 
+      background: 'var(--bg-darker)', 
+      borderTop: '1px solid var(--glass-border)',
+      display: 'flex',
+      flexWrap: 'wrap',
+      justifyContent: 'center',
+      gap: '40px',
+      marginTop: 'auto'
+    }}>
+      <div style={{ display: 'flex', alignItems: 'center', gap: '10px', color: 'var(--text-secondary)' }}>
+        <HelpCircle size={20} color="var(--saffron)" />
+        <Link href="/help" style={{ fontSize: '0.9rem' }}>Help Center</Link>
+      </div>
+      <div style={{ display: 'flex', alignItems: 'center', gap: '10px', color: 'var(--text-secondary)' }}>
+        <Mail size={20} color="var(--blue)" />
+        <Link href="mailto:support@indiahub.com" style={{ fontSize: '0.9rem' }}>Contact Support</Link>
+      </div>
+      <div style={{ display: 'flex', alignItems: 'center', gap: '10px', color: 'var(--text-secondary)' }}>
+        <ShieldCheck size={20} color="var(--green)" />
+        <Link href="/privacy" style={{ fontSize: '0.9rem' }}>Privacy & Terms</Link>
+      </div>
+    </footer>
+  );
+}
 
 const images = [
   "/Taj.jpg",
@@ -28,7 +57,8 @@ export default function Login() {
   };
 
   return (
-    <div style={{ display: 'flex', flexWrap: 'wrap', minHeight: '100vh', background: 'var(--bg-color)', paddingTop: '70px' }}>
+    <div style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh', background: 'var(--bg-color)', paddingTop: '70px' }}>
+      <div style={{ flex: 1, display: 'flex', flexWrap: 'wrap' }}>
       
       {/* Animated Image Side */}
       <div style={{ flex: '1 1 500px', position: 'relative', overflow: 'hidden', minHeight: '400px' }}>
@@ -107,6 +137,8 @@ export default function Login() {
         </div>
       </div>
 
+      </div>
+      <SupportFooter />
     </div>
   )
 }
